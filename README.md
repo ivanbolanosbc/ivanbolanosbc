@@ -2,6 +2,15 @@
 
 📍 Philadelphia &nbsp;|&nbsp; 🎓 INSEAD MBA '26
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=anthropic&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-121212?style=flat)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
+![Notion](https://img.shields.io/badge/Notion-000000?style=flat&logo=notion&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-1F77B4?style=flat)
+
 > Strategist turned builder.  
 > For 7 years I shaped product strategy and led transformation at banks and insurers across Latin America.  
 > Now I build what I used to wish existed.
