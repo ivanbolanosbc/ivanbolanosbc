@@ -2,9 +2,9 @@
 
 📍 Philadelphia &nbsp;|&nbsp; 🎓 INSEAD MBA '26
 
-> Strategist turned builder.
-> For 7 years I helped banks, insurers and consumer companies across Latin America decide which products to build, shape the strategy behind them and lead the transformation to get there.
-> Now I build what I used to wish existed, with AI as my engineering team.
+> Strategist turned builder.  
+> For 7 years I shaped product strategy and led transformation at banks and insurers across Latin America.  
+> Now I build what I used to wish existed.
 
 ---
 
