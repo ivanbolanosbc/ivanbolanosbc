@@ -4,7 +4,7 @@
 
 > Strategist turned builder.
 > For 7 years I helped banks, insurers and consumer companies across Latin America decide which products to build, shape the strategy behind them and lead the transformation to get there.
-> Now I build the products myself, with AI as my engineering team.
+> Now I build what I used to wish existed, with AI as my engineering team.
 
 ---
 
@@ -31,7 +31,11 @@
 - **INSEAD** — merit scholarship · Wharton MBA exchange · 1st place at the Startup Bootcamp with an AI nutrition platform
 - **PUCP** — Industrial Engineering, graduated with honours
 
-When I'm not building: competitive padel player, former national youth chess player, salsa dancer, indie rock guitarist. Singing: still in beta.
+---
+
+## 🎸 When I'm not building
+
+Competitive padel player, former national youth chess player, salsa dancer, indie rock guitarist. Singing: still in beta.
 
 ---
 
