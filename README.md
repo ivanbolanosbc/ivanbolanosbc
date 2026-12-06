@@ -1,6 +1,6 @@
 # Hi, I'm Ivan 👋
 
-📍 Philadelphia &nbsp;|&nbsp; 🎓 INSEAD MBA '26 &nbsp;|&nbsp;
+📍 Philadelphia &nbsp;|&nbsp; 🎓 INSEAD MBA '26
 
 > Strategist turned builder.
 > For 7 years I helped banks, insurers and consumer companies across Latin America decide which products to build, shape the strategy behind them and lead the transformation to get there.
@@ -10,7 +10,7 @@
 
 ## 🔧 What I'm building
 
-- **Empy** — shows Peruvian small businesses how a bank will evaluate their loan application, and what to fix before applying.
+- **[Empy](https://empy.pe)** — shows Peruvian small businesses how a bank will evaluate their loan application, and what to fix before applying.
 - **Checky** — helps people in Peru make big decisions with facts instead of advertising. Starting with financial products and schools, with health services next.
 
 ---
