@@ -17,12 +17,12 @@
 
 ## 📈 Background
 
-- **BBVA** — CEO Office; sized a $30M annual profit opportunity in cross-selling between wholesale and retail banking, with the incentive redesign adopted by the C-level steering committee
-- **Quona Capital** (fintech venture capital) — worked with the London team on the embedded insurance thesis with a leading global insurer across Brazil, Colombia and Mexico: a $14M opportunity across 10 portfolio fintechs
-- **Pacífico Seguros (Credicorp)** — CEO Office; co-led the 2025–2028 strategic plan across 8 business units and trained 80 senior leaders on the new governance model
-- **Interbank** — worked with the CFO to redesign governance for the bank's strategic initiatives in payments, open finance and GenAI
-- **Belcorp** — led pricing strategy for a $120M portfolio in Mexico and rolled out a regional model to 15 countries
-- **Rimac** — youngest product owner in the health division; built its first data mart and lifted retention by 5 points
+- **BBVA** — CEO Office; sized a $30M annual profit opportunity in cross-selling
+- **Quona Capital** (fintech VC) — embedded insurance thesis across 10 LatAm fintechs, a $14M opportunity
+- **Interbank** — worked with the CFO on governance for payments, open finance and GenAI
+- **Pacífico Seguros** — CEO Office; co-led the 2025–2028 strategic plan across 8 business units
+- **Belcorp** — led pricing strategy for a $120M portfolio in Mexico; regional model in 15 countries
+- **Rimac** — youngest product owner in health; built its first data mart, retention up 5 points
 
 ---
 
@@ -31,7 +31,7 @@
 - **INSEAD** — merit scholarship · Wharton MBA exchange · 1st place at the Startup Bootcamp with an AI nutrition platform
 - **PUCP** — Industrial Engineering, graduated with honours
 
-Off the clock: padel, chess (former national U16 player), salsa and a guitar.
+When I'm not building: competitive padel player, former national youth chess player, salsa dancer, indie rock guitarist. Singing: still in beta.
 
 ---
 
